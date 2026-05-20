@@ -1,0 +1,8 @@
+opencv-python
+torch
+transformers
+matplotlib
+numpy
+pillow
+huggingface-hub
+safetensors
