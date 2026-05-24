@@ -25,7 +25,7 @@ dengan visualisasi preprocessing seperti:
 
 ![InputImage](assets/doc/ss1.png)
 
-![InputVideo](assets/doc/ss3png)
+![InputVideo](assets/doc/ss3.png)
 
 ![InputWebcam](assets/doc/ss5.png)
 
